@@ -13,7 +13,7 @@ export default defineConfig({
   integrations: [
     starlight({
       plugins: [starlightThemeObsidian()],
-      //   customCss: ["./src/styles/global.css"],
+      customCss: ["./src/styles/global.css"],
       title: "How To Do Anything",
       social: [
         {
