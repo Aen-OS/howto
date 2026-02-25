@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@import "@fontsource-variable/funnel-display";
+@import "@fontsource-variable/funnel-sans";
+
+:root {
+  --font-display: "Funnel Display Variable", system-ui;
+  --font-sans: "Funnel Sans Variable", sans-serif;
+}
